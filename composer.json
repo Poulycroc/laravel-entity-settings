@@ -1,0 +1,36 @@
+{
+  "name": "poulycroc/laravel-entity-settings",
+  "description": "A polymorphic settings system for Laravel Eloquent models",
+  "keywords": [
+    "laravel",
+    "settings",
+    "eloquent",
+    "polymorphic"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "PoulyCroc",
+      "homepage": "https://github.com/Poulycroc"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "illuminate/database": "^11.0|^12.0",
+    "illuminate/support": "^11.0|^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Poulycroc\\EntitySettings\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Poulycroc\\EntitySettings\\EntitySettingsServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
